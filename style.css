@@ -1,0 +1,55 @@
+body{
+    color:#ff0000;
+    background:#1a0303;
+    margin px: 0;
+    font-family: "Ruslan Display", sans-serif;
+}
+
+header{
+    border-bottom :solid 2px white;
+    padding:20px;
+    font-size: 45px;
+}
+
+
+.chamada-texto {
+    background: #1a0303;;
+    padding-bottom: 80px;
+    padding-top: 23px;
+    display:flex;
+    justify-content: center;
+}
+
+.chamada-texto{
+    margin-right: 5%;
+    }
+
+    h1 {
+        font-size: 40px;
+      }
+      
+      p {
+        font-size: 20px;
+      }
+
+      img{
+        height: 200px;
+      }
+
+      .categoria{
+        display: flex;
+        overflow-x: auto;
+        gap: 10px;
+      }
+
+      .categoria{
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+
+      .categoria.videos img{
+        opacity: 0,5;
+      }
+
+     
+  
